@@ -53,6 +53,7 @@ Each entry of `states` has:
 | `shape` | `BlockState.getShape()` | Outline shape, used for targeting. |
 | `collision_shape` | `BlockState.getCollisionShape()` | Collision shape, used for movement. |
 | `luminance` | `BlockState.getLightEmission()` | Light level it emits, from `0` to `15`. |
+| `map_color` | `BlockState.getMapColor()` | Base map color as a packed RGB integer (`0` if transparent). |
 | `is_conductive` | `BlockState.isRedstoneConductor()` | It conducts redstone power. |
 | `is_spawnable` | `BlockState.isValidSpawn()` | Mobs can spawn on top of it, ignoring rules for specific mobs. |
 

@@ -129,6 +129,7 @@ public class BlockExtractor {
             data.add("collision_shape", new dev.mcbookshelf.mcdata.VoxelShape(collisionShape).optimize().toJson());
 
             data.addProperty("luminance", state.getLightEmission());
+            data.addProperty("map_color", state.getMapColor(EmptyBlockGetter.INSTANCE, BlockPos.ZERO).col);
             data.addProperty("is_conductive", state.isRedstoneConductor(EmptyBlockGetter.INSTANCE, BlockPos.ZERO));
             data.addProperty("is_spawnable", state.isValidSpawn(EmptyBlockGetter.INSTANCE, BlockPos.ZERO, EntityTypes.MARKER));
 
